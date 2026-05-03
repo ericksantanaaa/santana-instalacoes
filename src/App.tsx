@@ -1,5 +1,7 @@
 import { Button } from "./components/Button";
 import { Header } from "./components/Header";
+import { Features, IconeRaioPreto } from "./components/features";
+import { Services } from "./components/Services";
 
 function App() {
   return (
@@ -8,59 +10,68 @@ function App() {
 
       <Header />
 
-      <main className="px-8 mt-16 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div className="flex flex-col items-start">
-          <div className="flex items-center gap-2 border border-gray-800 rounded-full px-4 py-1.5 mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#FDD71C] shadow-[0_0_8px_#FDD71C]"></span>
-            <span className="text-[#FDD71C] text-xs font-bold tracking-wider">
-              Atendimento 24h · EMERGÊNCIAS
-            </span>
+      <main className="pt-32 px-8 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="flex flex-col items-start">
+            <div className="flex items-center gap-2 border border-gray-800 rounded-full px-4 py-1.5 mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#FDD71C] shadow-[0_0_8px_#FDD71C]"></span>
+              <span className="text-[#FDD71C] text-xs font-bold tracking-wider">
+                Atendimento 24h · EMERGÊNCIAS
+              </span>
+            </div>
+
+            <h1 className="text-5xl md:text-7xl text-white font-bold tracking-tight mb-2">
+              Energia segura.
+            </h1>
+
+            <h2 className="text-5xl md:text-7xl font-bold tracking-tight mb-8">
+              <span className="text-[#FDD71C]">Trabalho </span>
+              <span className="text-white">impecável.</span>
+            </h2>
+
+            <p className="text-gray-400 text-lg max-w-md mb-10 leading-relaxed">
+              Mais de 20 anos transformando projetos elétricos em soluções
+              confiáveis para residências, comércios e indústrias.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <Button
+                texto="Solicitar Orçamento"
+                variante="primario"
+                icone={<IconeRaioPreto />}
+              />
+
+              <Button texto="Ver Projetos" variante="terciario" />
+            </div>
+
+            <Features />
           </div>
 
-          <h1 className="text-5xl md:text-7xl text-white font-bold tracking-tight mb-2">
-            Energia segura.
-          </h1>
+          <div className="relative w-full h-[400px] md:h-[500px] mt-10 lg:mt-0">
+            <img
+              src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=1000&auto=format&fit=crop"
+              alt="Eletricista trabalhando"
+              className="object-cover w-full h-full opacity-90 rounded-2xl"
+            />
 
-          <h2 className="text-5xl md:text-7xl font-bold tracking-tight mb-2">
-            <span className="text-[#FDD71C]">Trabalho</span>
-          </h2>
-          <h2 className="text-5xl md:text-7xl font-bold tracking-tight mb-2">
-            <span className="text-white">impecável.</span>
-          </h2>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-2xl"></div>
 
-          <p className="text-gray-400 text-lg max-w-md mb-10 leading-relaxed">
-            Mais de 20 anos transformando projetos elétricos em soluções
-            confiáveis para residências, comércios e indústrias.
-          </p>
+            <div className="absolute bottom-6 left-6 md:-left-8 bg-[#1A1A1A] border border-gray-800 p-6 flex items-center gap-5 shadow-2xl rounded-xl w-max">
+              <span className="text-[#FDD71C] text-4xl font-bold">+20</span>
 
-          <div className="flex flex-wrap gap-4">
-            <Button texto="Solicitar Orçamento" variante="primario" />
-            <Button texto="Ver projetos" variante="terciario" />
-          </div>
-        </div>
-
-        <div className="relative w-full h-[400px] md:h-[500px] mt-10 lg:mt-0">
-          <img
-            src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=1000&auto=format&fit=crop"
-            alt="Eletricista trabalhando"
-            className="object-cover w-full h-full opacity-90 rounded-2xl"
-          />
-
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-2xl"></div>
-
-          <div className="absolute bottom-6 left-6 md:-left-8 bg-[#1A1A1A] border border-gray-800 p-6 flex items-center gap-5 shadow-2xl rounded-xl w-max">
-            <span className="text-[#FDD71C] text-4xl font-bold">+20</span>
-
-            <div className="flex flex-col">
-              <span className="text-white font-bold text-sm whitespace-nowrap">
-                Anos de Experiência
-              </span>
-              <span className="text-gray-400 text-xs whitespace-nowrap">
-                Centenas de obras entregues
-              </span>
+              <div className="flex flex-col">
+                <span className="text-white font-bold text-sm whitespace-nowrap">
+                  Anos de Experiência
+                </span>
+                <span className="text-gray-400 text-xs whitespace-nowrap">
+                  Centenas de obras entregues
+                </span>
+              </div>
             </div>
           </div>
         </div>
+
+        <Services />
       </main>
     </div>
   );
