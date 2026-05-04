@@ -2,6 +2,8 @@ import { Button } from "./components/Button";
 import { Header } from "./components/Header";
 import { Features, IconeRaioPreto } from "./components/features";
 import { Services } from "./components/Services";
+import { Portfolio } from "./components/Portifolio";
+import { Certificacoes } from "./components/Certificacoes";
 
 function App() {
   return (
@@ -72,6 +74,8 @@ function App() {
         </div>
 
         <Services />
+        <Portfolio />
+        <Certificacoes />
       </main>
     </div>
   );
