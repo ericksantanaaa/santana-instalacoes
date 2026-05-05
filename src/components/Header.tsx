@@ -36,22 +36,27 @@ export function Header() {
       </div>
 
       <nav className="hidden md:flex gap-8 text-gray-400 font-medium">
-        <a href="#" className="hover:text-[#FDD71C] transition-colors">
+        <a href="#servicos" className="hover:text-[#FDD71C] transition-colors">
           Serviços
         </a>
-        <a href="#" className="hover:text-[#FDD71C] transition-colors">
+        <a href="#portifolio" className="hover:text-[#FDD71C] transition-colors">
           Portfólio
         </a>
-        <a href="#" className="hover:text-[#FDD71C] transition-colors">
+        <a href="#certificacoes" className="hover:text-[#FDD71C] transition-colors">
           Especializações
         </a>
-        <a href="#" className="hover:text-[#FDD71C] transition-colors">
+        <a href="#contato" className="hover:text-[#FDD71C] transition-colors">
           Contato
+        </a>
+        <a href="#localizacao" className="hover:text-[#FDD71C] transition-colors">
+          Localização
         </a>
       </nav>
 
       <div className={`transition-all ${rolou ? "scale-90" : "scale-100"}`}>
-        <Button texto="Pedir Orçamento" variante="secundario" />
+        <a href="#contato">
+          <Button texto="Pedir Orçamento" variante="secundario" />
+        </a>
       </div>
     </header>
   );

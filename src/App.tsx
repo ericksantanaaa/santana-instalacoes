@@ -40,13 +40,17 @@ function App() {
             </p>
 
             <div className="flex flex-wrap gap-4">
-              <Button
-                texto="Solicitar Orçamento"
-                variante="primario"
-                icone={<IconeRaioPreto />}
-              />
+              <a href="#contato">
+                <Button
+                  texto="Solicitar Orçamento"
+                  variante="primario"
+                  icone={<IconeRaioPreto />}
+                />
+              </a>
 
-              <Button texto="Ver Projetos" variante="terciario" />
+              <a href="#portifolio">
+                <Button texto="Ver Projetos" variante="terciario" />
+              </a>
             </div>
 
             <Features />

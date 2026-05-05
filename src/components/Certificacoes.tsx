@@ -121,8 +121,6 @@ export function Certificacoes() {
     <section
       id="certificacoes"
       ref={domRef}
-      /* Alteramos de bg-black para bg-[#111] para ser o fundo real 
-       e removemos o -mx-8 se ele estiver causando conflito de cor com a lateral */
       className={`bg-[#111] px-8 py-24 md:py-32 border-t border-gray-800 transition-all duration-1000 ease-out ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-20"
       }`}

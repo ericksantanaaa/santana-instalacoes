@@ -110,6 +110,7 @@ export function Portfolio() {
 
   return (
     <section
+      id="portifolio"
       ref={domRef}
       className={`bg-[#151515] -mx-8 px-8 py-32 border-t border-gray-800 overflow-hidden transition-all duration-1000 ease-out ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-20"

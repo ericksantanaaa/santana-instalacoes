@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
-body {
-  background-color: #111111;
-  color: white;
+section[id] {
+  scroll-margin-top: 50px;
+}
+
+html {
+  scroll-behavior: smooth;
 }
