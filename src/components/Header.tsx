@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "./Button";
-import logoImg from "../assets/Logotipo-eletricista-2.png";
+import logoImg from "../assets/Logotipo-eletricista-1.png";
 
 export function Header() {
   const [rolou, setRolou] = useState(false);
@@ -22,17 +22,17 @@ export function Header() {
           : "bg-transparent py-6"
       }`}
     >
-      <div className="flex items-center gap-2">
-        <img
-          src={logoImg}
-          alt="Logo Eletricista"
-          className={`transition-all duration-300 drop-shadow-[0_0_15px_rgba(253,215,28,0.4)] ${
-            rolou ? "h-10" : "h-14"
-          }`}
-        />
-        <span className="text-white text-xl font-bold tracking-wide">
-          Eletricista.
-        </span>
+      <div className="relative flex items-center h-full">
+        <a href="#" className="absolute left-0 transition-all duration-300">
+          <img
+            src={logoImg}
+            alt="Santana Instalações"
+            
+            className={`transition-all duration-300 object-contain max-w-none ${
+              rolou ? "h-9 translate-y-0" : "h-13 translate-y-2"
+            }`}
+          />
+        </a>
       </div>
 
       <nav className="hidden md:flex gap-8 text-gray-400 font-medium">

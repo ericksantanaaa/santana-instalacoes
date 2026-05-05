@@ -1,9 +1,12 @@
 import { Button } from "./components/Button";
 import { Header } from "./components/Header";
-import { Features, IconeRaioPreto } from "./components/features";
+import { Features, IconeRaioPreto } from "./components/Features";
 import { Services } from "./components/Services";
 import { Portfolio } from "./components/Portifolio";
 import { Certificacoes } from "./components/Certificacoes";
+import { Contato } from "./components/Contato";
+import { Localizacao } from "./components/Localizacao";
+import { Footer } from "./components/Footer";
 
 function App() {
   return (
@@ -76,7 +79,10 @@ function App() {
         <Services />
         <Portfolio />
         <Certificacoes />
+        <Contato />
+        <Localizacao />
       </main>
+      <Footer />
     </div>
   );
 }
